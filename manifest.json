@@ -1,0 +1,53 @@
+{
+ "schema_version": 1,
+ "generated": "2026-11-27",
+ "sources": {
+  "math": "questionbank-export-2026-11-26.pdf",
+  "rw": "questionbank-export-2026-11-26_2.pdf"
+ },
+ "counts": {
+  "total_extracted": 4125,
+  "active": 4122,
+  "duplicates_removed": 3,
+  "needs_review": 84,
+  "by_subject": {
+   "Math": 2092,
+   "Reading and Writing": 2030
+  },
+  "by_topic": {
+   "Math / Algebra": 678,
+   "Math / Advanced Math": 583,
+   "Math / Problem-Solving and Data Analysis": 464,
+   "Math / Geometry and Trigonometry": 367,
+   "Reading and Writing / Information and Ideas": 609,
+   "Reading and Writing / Craft and Structure": 521,
+   "Reading and Writing / Expression of Ideas": 438,
+   "Reading and Writing / Standard English Conventions": 462
+  },
+  "by_difficulty": {
+   "Hard": 1297,
+   "Easy": 1470,
+   "Medium": 1355
+  },
+  "by_answer_type": {
+   "free_response": 433,
+   "mc": 3608,
+   "none": 81
+  }
+ },
+ "files": {
+  "index": "data/questions.json",
+  "text": [
+   "data/text_math.json",
+   "data/text_rw.json"
+  ],
+  "review_queue": "data/review_queue.json",
+  "images": "images/<math|rw>/<id>_q.webp and <id>_r.webp"
+ },
+ "notes": [
+  "difficulty, topic (Domain) and subtopic (Skill) are the official labels printed in the PDFs; none were estimated",
+  "order_in_pdf / page_start / page_end locate each question in its source PDF (the PDFs have no numbered questions; IDs are original)",
+  "Math symbols, graphs and tables exist only in the images; text files are for search only",
+  "records with active=false are exact duplicates of duplicate_of and are kept in the index only for traceability"
+ ]
+}

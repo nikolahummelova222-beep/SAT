@@ -1,0 +1,314 @@
+{
+ "math": {
+  "source_count_unanchored_text_scan": 2095,
+  "source_unique_ids": 2095,
+  "extracted": 2095,
+  "extracted_unique_ids": 2095,
+  "ids_missing_from_extraction": [],
+  "ids_not_in_source_scan": [],
+  "no_question_image": 0,
+  "no_rationale_image": 0,
+  "image_files_missing_on_disk": 0,
+  "answer_types": {
+   "free_response": 433,
+   "mc": 1581,
+   "none": 81
+  },
+  "difficulty": {
+   "Hard": 645,
+   "Easy": 770,
+   "Medium": 680
+  },
+  "topics": {
+   "Algebra": 679,
+   "Advanced Math": 585,
+   "Problem-Solving and Data Analysis": 464,
+   "Geometry and Trigonometry": 367
+  },
+  "skills_count": 19,
+  "multi_page": 109,
+  "answer_vs_rationale": {
+   "key_matches_rationale": 1579,
+   "KEY_CONFLICTS_WITH_RATIONALE": 2
+  },
+  "answer_conflicts": [
+   [
+    "bf5f80c6",
+    "A",
+    "D"
+   ],
+   [
+    "1e11190a",
+    "B",
+    "C"
+   ]
+  ],
+  "mc_with_4_choice_labels": 1581,
+  "mc_total": 1581,
+  "flags": {
+   "no_answer_key_line": 81,
+   "key_conflicts_with_rationale": 2
+  },
+  "flagged_questions": 83,
+  "dup_groups_by_text": [
+   [
+    "3d1070c9",
+    "ee1f63c0",
+    "1fe09f90",
+    "a232aa96",
+    "a73a5c22",
+    "837e9da7",
+    "2f8a580c",
+    "0a47ef4c",
+    "39652e93",
+    "3e28a622"
+   ],
+   [
+    "002dba45",
+    "00723d16",
+    "5b8a8475",
+    "db422e7f",
+    "01682aa5",
+    "92aa3a94",
+    "184ce5aa",
+    "4722abd2"
+   ],
+   [
+    "edc1b7b7",
+    "3409707e",
+    "608eeb6e",
+    "7efe5495",
+    "f5563c26",
+    "1a0baf64",
+    "aff28230",
+    "f5929f7a",
+    "ea8bd66f",
+    "150c0c1b",
+    "8a87c2c8",
+    "6ba39da5",
+    "1362ccde",
+    "a0489274",
+    "9db5b5c1",
+    "adb0c96c",
+    "79be5180",
+    "092ad67d",
+    "ffb371f5",
+    "bd45df49",
+    "e0177f5f",
+    "f718c9cf",
+    "4e400635",
+    "07898d2b",
+    "570b5a5d",
+    "aacc834b",
+    "cfa392c3",
+    "4ec95eab",
+    "3a84f885",
+    "a94ed4e0",
+    "e3bbde69",
+    "e53688cb",
+    "d1aeb6f1",
+    "c43a9964",
+    "73b3b7d8",
+    "3148fe3e",
+    "e8779461",
+    "3edd35c8",
+    "58b109d4"
+   ],
+   [
+    "fa80893a",
+    "0adbe034",
+    "3c20deb8",
+    "9b886541",
+    "590f2187",
+    "2f0a43b2",
+    "088bc84e",
+    "40ba6288",
+    "018a2704",
+    "b4553284",
+    "620abf36",
+    "0d685865",
+    "b82a943c",
+    "eac739b2",
+    "3c4ce699",
+    "2e8cc1c0",
+    "ce314070",
+    "ce6b52d8",
+    "83fb222d",
+    "7a987ae4",
+    "d0a2fed5",
+    "4e77195b",
+    "5eb4918d",
+    "4f7981a0",
+    "4771a64a",
+    "4d56adc6",
+    "45bba652",
+    "49cd76d5",
+    "f60aa0dc",
+    "70774aa4",
+    "6fa593f1",
+    "0380bbdc",
+    "c303ad23",
+    "c6e85cd7",
+    "09e5e4d3"
+   ],
+   [
+    "bd9eb2b5",
+    "0d391910",
+    "346d5c2e",
+    "73b5f330",
+    "1f0966db",
+    "2cf7f039"
+   ],
+   [
+    "1480dd5c",
+    "0d5495a6",
+    "c01f4a95"
+   ],
+   [
+    "ff501705",
+    "b5f62071",
+    "f75bd744",
+    "45a534d0",
+    "36fd6752",
+    "59352689",
+    "14360f84"
+   ],
+   [
+    "764efb37",
+    "465c73ad",
+    "f2b63f49",
+    "05417146",
+    "51aabd93",
+    "f8fa0cf0",
+    "60f71697",
+    "87cc4d49",
+    "bf749912",
+    "87071893",
+    "771bd0ca",
+    "c7d7980e",
+    "56e1b09e",
+    "59afe8db",
+    "eafdbbbd"
+   ],
+   [
+    "baca4a4c",
+    "e7b6f0d1",
+    "da2e9202",
+    "d76ab4f5"
+   ],
+   [
+    "097e10f5",
+    "23758540"
+   ],
+   [
+    "b0fc3166",
+    "e6545fa8",
+    "1006cad7",
+    "ccc3ad6b",
+    "5f46fc76"
+   ],
+   [
+    "7fac16fb",
+    "361f97c7",
+    "4702da8f",
+    "8375e970",
+    "4e97f862",
+    "f79fffba",
+    "e4a588ca",
+    "2e379126",
+    "81390d6c",
+    "788bfd56",
+    "369b7bb7",
+    "c4259674",
+    "bd4d0e0c",
+    "c13016f9",
+    "20722644",
+    "dbe9b217",
+    "94ff3e2d",
+    "09f58996",
+    "3c600337",
+    "c1eead73",
+    "79ba511a",
+    "befeb95f",
+    "de362c2f",
+    "e6a8ce94"
+   ],
+   [
+    "e142f83c",
+    "11b04fd3"
+   ],
+   [
+    "e723bd67",
+    "6cb9bf45",
+    "a049f400",
+    "d9733ed9",
+    "d8539e09",
+    "48fb34c8",
+    "f8ff3249"
+   ],
+   [
+    "979c6ebc",
+    "f03465dc",
+    "75012ee7"
+   ]
+  ],
+  "dup_groups_by_text_n": 143,
+  "dup_groups_by_image": [
+   [
+    "d8539e09",
+    "f8ff3249"
+   ],
+   [
+    "d3f7c429",
+    "dd3a910a"
+   ],
+   [
+    "99c5e794",
+    "c048055c"
+   ]
+  ],
+  "dup_groups_by_image_n": 3
+ },
+ "rw": {
+  "source_count_unanchored_text_scan": 2030,
+  "source_unique_ids": 2030,
+  "extracted": 2030,
+  "extracted_unique_ids": 2030,
+  "ids_missing_from_extraction": [],
+  "ids_not_in_source_scan": [],
+  "no_question_image": 0,
+  "no_rationale_image": 0,
+  "image_files_missing_on_disk": 0,
+  "answer_types": {
+   "mc": 2030
+  },
+  "difficulty": {
+   "Hard": 653,
+   "Medium": 676,
+   "Easy": 701
+  },
+  "topics": {
+   "Information and Ideas": 609,
+   "Craft and Structure": 521,
+   "Expression of Ideas": 438,
+   "Standard English Conventions": 462
+  },
+  "skills_count": 11,
+  "multi_page": 147,
+  "answer_vs_rationale": {
+   "key_matches_rationale": 2030
+  },
+  "answer_conflicts": [],
+  "mc_with_4_choice_labels": 2029,
+  "mc_total": 2030,
+  "flags": {
+   "mc_choice_labels_unexpected": 1
+  },
+  "flagged_questions": 1,
+  "dup_groups_by_text": [],
+  "dup_groups_by_text_n": 0,
+  "dup_groups_by_image": [],
+  "dup_groups_by_image_n": 0
+ },
+ "cross_file_id_overlap": []
+}
